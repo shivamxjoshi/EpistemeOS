@@ -1,0 +1,4 @@
+{"id":"capital-france","prompt":"What is the capital of France?","answer":"Paris","kind":"fact"}
+{"id":"two-plus-two","prompt":"What is 2 + 2?","answer":"4","kind":"math"}
+{"id":"water-freezing","prompt":"At sea level, water freezes at what temperature in Celsius?","answer":"0","kind":"fact"}
+{"id":"python-list","prompt":"How do you append an item to a Python list?","answer":"append","kind":"code"}

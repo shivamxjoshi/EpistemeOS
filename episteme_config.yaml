@@ -1,0 +1,19 @@
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+wake_cycle:
+  seed_urls:
+    - https://example.com
+  max_claims_per_source: 12
+  contradiction_threshold: 0.72
+lab_sandbox:
+  timeout_seconds: 5
+  max_memory_mb: 256
+  enable_code_verification: true
+sleep_cycle:
+  replay_buffer_ratio: 0.30
+  lora_r: 8
+  lora_alpha: 16
+  epochs: 1
+  use_4bit: true
+immune_system:
+  min_benchmark_score: 0.80
+  max_regression_tolerance: 0.10
